@@ -1,0 +1,18 @@
+#!/bin/bash
+#
+# This script opens Neovim and automatically starts the
+# built-in package manager's update process.
+#
+# NOTE: This process is INTERACTIVE.
+# You will need to manually type :write to confirm the updates
+# and :qa to quit.
+#
+
+echo "Starting Neovim and running vim.pack.update()..."
+echo "Please review the updates in Neovim, then type :write to confirm."
+
+# This command opens nvim and runs the update function.
+# It will drop you directly into the update review buffer.
+nvim -c "lua vim.pack.update()"
+
+echo "Neovim has been closed."

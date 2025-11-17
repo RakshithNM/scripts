@@ -1,0 +1,20 @@
+#!/bin/bash
+# Simple dictionary lookup using the DICT protocol and curl
+# Usage: dict <word>
+
+# Check if a word was provided
+if [ -z "$1" ]; then
+  echo "Usage: dict <word>"
+  exit 1
+fi
+
+WORD="$1"
+
+echo "🔍 Looking up definition for: $WORD"
+echo "-------------------------------------"
+
+# Query the dict server
+dig ${WORD}.dict @dns.toys +short
+
+echo "-------------------------------------"
+echo "📘 Source: ${DICT_SERVER}"

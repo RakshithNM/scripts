@@ -1,0 +1,17 @@
+#!/bin/bash
+
+if [ -n "$1" ]; then
+  printf "%s\n" "$1" | nc termbin.com 9999
+  exit 0
+fi
+
+if [ ! -t 0 ]; then
+  cat - | nc termbin.com 9999
+  exit 0
+fi
+
+echo "Usage:"
+echo "  ix 'your text'"
+echo "  echo 'your text' | ix"
+echo "  ix < file.txt"
+

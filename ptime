@@ -1,0 +1,21 @@
+#!/bin/bash
+# Simple utility to get time of a place 
+# Usage: ptime <place>
+
+# Check if a word was provided
+if [ -z "$1" ]; then
+  echo "Usage: ptime <place>"
+  exit 1
+fi
+
+PLACE="$1"
+
+echo "⏱️ The time at: $PLACE"
+echo "-------------------------------------"
+
+# Query the dict server
+dig ${PLACE}.time @dns.toys +short
+
+echo "-------------------------------------"
+echo "📘 Source: @dns.toys"
+

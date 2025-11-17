@@ -1,0 +1,7 @@
+echo "ascii_time => prints time in ASCII" | lolcat
+echo "nwrite => prints the text N times in ordered list with numbers" | lolcat
+echo "dict => find the meaning of the word" | lolcat
+echo "ix => online paste bin" | lolcat
+echo "ptime => find the time of a place" | lolcat 
+echo "update_nvim => update packages in neovim" | lolcat 
+echo "weather => find the weather of a place" | lolcat

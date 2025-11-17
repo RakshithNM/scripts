@@ -1,0 +1,10 @@
+#!/bin/bash
+
+if [ -z "$1" ] || [ -z "$2" ]; then
+  echo "Usage: nwrite <number> \"text to repeat\""
+  exit 1
+fi
+
+for ((i = 1; i <= $1; i++)); do
+  echo "$i. $2"
+done

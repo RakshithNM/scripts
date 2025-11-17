@@ -1,0 +1,8 @@
+#!/bin/zsh
+
+while true; do
+  clear
+  date +"%T" | figlet -c -k | lolcat
+  sleep 1
+done
+
